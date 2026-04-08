@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>Document</title> 
+    </head>
+     <body>  
+           <script>    
+                function mostra(frase) {      
+             document.write(frase);   
+            document.write("<br");     
+            }        
+            var vitorias = parseInt(prompt("Quantos jogos o Cru venceu?")); 
+            var empates = parseInt(prompt("Quantos jogos o Cru empatou?"));  
+            var derrotas = parseInt(prompt("Quantos jogos o Cru perdeu?"));   
+            var vitoriasRival = parseInt(prompt("Quantos jogos o CAM venceu?"));
+            var empatesRival = parseInt(prompt("Quantos jogos o CAM empatou?"));   
+            var derrotasRival = parseInt(prompt("Quantos jogos o CAM perdeu?"));     
+            var pontos = (vitorias * 3) + empates + derrotas;   
+            var pontosRival = (vitoriasRival * 3) + empatesRival + derrotasRival;    
+          mostra("Nosso time tem: " + pontos + "pontos!");      
+        mostra("Enquanto o Atletico ficou com: " + pontosRival + " pontos!") 
+        if (pontos > pontosRival) {       
+     mostra("Nosso time está indo MELHOR que o CAM!");    
+         }  
+    if (pontos < pontosRival) {     
+    mostra("Nosso time está indo PIOR que o CAM!");   
+      }    
+           if (pontos == pontosRival) {      
+    mostra("Nosso time está indo EMPATADO que o CAM!");   
+      }   
+      </script>
+     </body>
+    </head>
